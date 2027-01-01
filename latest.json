@@ -1,7 +1,7 @@
 {
-  "versionCode": 104,
-  "versionName": "1.0.104",
-  "apkUrl": "https://raw.githubusercontent.com/lukaspartila-lab/Diktat-releases/main/apk/tony-104.apk",
-  "sha256": "6fab80a795c9ec002d593675da5056516b6d5a8a6482056461e6e09bfd1bf553",
-  "notes": "Merge pull request #25 from lukaspartila-lab/cursor/qs-widget-shortcuts-af91"
+  "versionCode": 110,
+  "versionName": "1.0.110",
+  "apkUrl": "https://raw.githubusercontent.com/lukaspartila-lab/Diktat-releases/main/apk/tony-110.apk",
+  "sha256": "6ae21310b0f9e3b9684c3ca2ca01d77b45715dbf926579122d290c3d8d61b702",
+  "notes": "Merge pull request #26 from lukaspartila-lab/cursor/filler-words-af91"
 }
