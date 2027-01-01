@@ -1,7 +1,7 @@
 {
-  "versionCode": 96,
-  "versionName": "1.0.96",
-  "apkUrl": "https://raw.githubusercontent.com/lukaspartila-lab/Diktat-releases/main/apk/tony-96.apk",
-  "sha256": "560c67e0ba49e4980ed3196e77981b5240939bde97a949409c38a5da836446dd",
-  "notes": "Merge pull request #24 from lukaspartila-lab/cursor/privacy-hotfix-af91"
+  "versionCode": 99,
+  "versionName": "1.0.99",
+  "apkUrl": "https://raw.githubusercontent.com/lukaspartila-lab/Diktat-releases/main/apk/tony-99.apk",
+  "sha256": "930b749ad92b3a4a479820951958e3ee0cfcb10a3e8cd24676204bf0fa713fd5",
+  "notes": "Merge pull request #23 from lukaspartila-lab/cursor/voice-keyboard-af91"
 }
