@@ -1,7 +1,7 @@
 {
-  "versionCode": 57,
-  "versionName": "1.0.57",
-  "apkUrl": "https://raw.githubusercontent.com/lukaspartila-lab/Diktat-releases/main/apk/tony-57.apk",
-  "sha256": "5ef298ad296db6b2f5803182cd28ec3f204c79be066a27e861afa2ee77ab6930",
-  "notes": "Merge pull request #12 from lukaspartila-lab/cursor/free-no-billing-af91"
+  "versionCode": 62,
+  "versionName": "1.0.62",
+  "apkUrl": "https://raw.githubusercontent.com/lukaspartila-lab/Diktat-releases/main/apk/tony-62.apk",
+  "sha256": "73e0c75a4b761cf24ca85dae82f4bd8b8422a4d33eda61c0a8e400258fbc3957",
+  "notes": "Merge pull request #13 from lukaspartila-lab/cursor/ui-languages-af91"
 }
