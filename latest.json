@@ -1,7 +1,7 @@
 {
-  "versionCode": 46,
-  "versionName": "1.0.46",
-  "apkUrl": "https://raw.githubusercontent.com/lukaspartila-lab/Diktat-releases/main/apk/tony-46.apk",
-  "sha256": "ec6cca3971fb7d0ea0247e8710397afff2aa3dab5e5e12123d7b125e69239c8a",
-  "notes": "Merge stacked PRs #4, #5, #7, #8, #9 (TONY rebrand + fixes) into main"
+  "versionCode": 49,
+  "versionName": "1.0.49",
+  "apkUrl": "https://raw.githubusercontent.com/lukaspartila-lab/Diktat-releases/main/apk/tony-49.apk",
+  "sha256": "b40fe4598e70ff9f846512d807fc8db2bbb712b0f18b9cab7d7d9f9d7b5c172c",
+  "notes": "Merge pull request #10 from lukaspartila-lab/cursor/update-check-states-af91"
 }
