@@ -1,7 +1,7 @@
 {
-  "versionCode": 68,
-  "versionName": "1.0.68",
-  "apkUrl": "https://raw.githubusercontent.com/lukaspartila-lab/Diktat-releases/main/apk/tony-68.apk",
-  "sha256": "c39c4c1f00e81e62a08891f8ff959179a7dcdf278740e1cc4664e0f106932a85",
-  "notes": "Merge pull request #15 from lukaspartila-lab/cursor/note-export-af91"
+  "versionCode": 71,
+  "versionName": "1.0.71",
+  "apkUrl": "https://raw.githubusercontent.com/lukaspartila-lab/Diktat-releases/main/apk/tony-71.apk",
+  "sha256": "79e6b956ebc9f4788ab32ae02aa51861922a12fc318dec1d864d0030d23edfbc",
+  "notes": "Merge pull request #16 from lukaspartila-lab/cursor/note-folders-af91"
 }
