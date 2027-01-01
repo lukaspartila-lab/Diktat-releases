@@ -1,7 +1,7 @@
 {
-  "versionCode": 49,
-  "versionName": "1.0.49",
-  "apkUrl": "https://raw.githubusercontent.com/lukaspartila-lab/Diktat-releases/main/apk/tony-49.apk",
-  "sha256": "b40fe4598e70ff9f846512d807fc8db2bbb712b0f18b9cab7d7d9f9d7b5c172c",
-  "notes": "Merge pull request #10 from lukaspartila-lab/cursor/update-check-states-af91"
+  "versionCode": 52,
+  "versionName": "1.0.52",
+  "apkUrl": "https://raw.githubusercontent.com/lukaspartila-lab/Diktat-releases/main/apk/tony-52.apk",
+  "sha256": "945eb71dcf6a6309c28c95488fb2f3823a454ebe857cc0ba754b57a9343c89ea",
+  "notes": "Merge pull request #11 from lukaspartila-lab/cursor/bubble-competitor-ux-af91"
 }
