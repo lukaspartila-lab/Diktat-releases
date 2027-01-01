@@ -1,7 +1,7 @@
 {
-  "versionCode": 43,
-  "versionName": "1.0.43",
-  "apkUrl": "https://raw.githubusercontent.com/lukaspartila-lab/Diktat-releases/main/apk/tinydictate-43.apk",
-  "sha256": "a52e1717fbfb04545156c6e71722be421ae1c28e2806fd5f698f10370c6a472d",
-  "notes": "Merge pull request #3 from lukaspartila-lab/cursor/in-app-auto-update-af91"
+  "versionCode": 46,
+  "versionName": "1.0.46",
+  "apkUrl": "https://raw.githubusercontent.com/lukaspartila-lab/Diktat-releases/main/apk/tony-46.apk",
+  "sha256": "ec6cca3971fb7d0ea0247e8710397afff2aa3dab5e5e12123d7b125e69239c8a",
+  "notes": "Merge stacked PRs #4, #5, #7, #8, #9 (TONY rebrand + fixes) into main"
 }
