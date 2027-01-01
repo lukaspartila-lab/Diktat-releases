@@ -1,7 +1,7 @@
 {
-  "versionCode": 83,
-  "versionName": "1.0.83",
-  "apkUrl": "https://raw.githubusercontent.com/lukaspartila-lab/Diktat-releases/main/apk/tony-83.apk",
-  "sha256": "5b8e2ec6ac3bcf51d215cc78678297ad375d622fd28708d682e01f04cb3fa89f",
-  "notes": "Merge pull request #20 from lukaspartila-lab/cursor/dictation-history-af91"
+  "versionCode": 86,
+  "versionName": "1.0.86",
+  "apkUrl": "https://raw.githubusercontent.com/lukaspartila-lab/Diktat-releases/main/apk/tony-86.apk",
+  "sha256": "0e3bef712d71b1c4c9ea03f724f8035f79a5dfa77715ccf46772defe04b3f626",
+  "notes": "Merge pull request #21 from lukaspartila-lab/cursor/pause-cancel-af91"
 }
