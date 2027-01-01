@@ -1,1 +1,7 @@
-{"versionCode":0,"versionName":"0.0.0","apkUrl":"","sha256":"","notes":""}
+{
+  "versionCode": 43,
+  "versionName": "1.0.43",
+  "apkUrl": "https://raw.githubusercontent.com/lukaspartila-lab/Diktat-releases/main/apk/tinydictate-43.apk",
+  "sha256": "a52e1717fbfb04545156c6e71722be421ae1c28e2806fd5f698f10370c6a472d",
+  "notes": "Merge pull request #3 from lukaspartila-lab/cursor/in-app-auto-update-af91"
+}
