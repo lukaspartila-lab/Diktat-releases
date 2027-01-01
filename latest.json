@@ -1,7 +1,7 @@
 {
-  "versionCode": 126,
-  "versionName": "1.0.126",
-  "apkUrl": "https://raw.githubusercontent.com/lukaspartila-lab/Diktat-releases/main/apk/tony-126.apk",
-  "sha256": "485917da72b78e06ccb7a905258ab8ae1886d343403671672e377c287c0947a1",
-  "notes": "Merge pull request #27 from lukaspartila-lab/cursor/security-at-rest-af91"
+  "versionCode": 145,
+  "versionName": "1.0.145",
+  "apkUrl": "https://raw.githubusercontent.com/lukaspartila-lab/Diktat-releases/main/apk/tony-145.apk",
+  "sha256": "ab64cc8e1002fe7f737beb8261c340aa6cd4b3eb6bd15918fbd80bb87f0e0f1d",
+  "notes": "Merge pull request #28 from lukaspartila-lab/cursor/security-privacy-af91"
 }
