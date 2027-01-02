@@ -1,7 +1,7 @@
 {
-  "versionCode": 179,
-  "versionName": "1.0.179",
-  "apkUrl": "https://raw.githubusercontent.com/lukaspartila-lab/Diktat-releases/main/apk/tony-179.apk",
-  "sha256": "d006684a7dc5b9d0e45f22b4f3b2bd82b374aa8a9f4b062acb731a424870fac8",
-  "notes": "Merge pull request #31 from lukaspartila-lab/cursor/speech-models-af91"
+  "versionCode": 180,
+  "versionName": "1.0.180",
+  "apkUrl": "https://raw.githubusercontent.com/lukaspartila-lab/Diktat-releases/main/apk/tony-180.apk",
+  "sha256": "be5e54656457a8f8862c15dbc88dfc8b84250e8b47aee2ae65da35539fa4267e",
+  "notes": "Merge pull request #35 from lukaspartila-lab/ci/self-hosted-runner"
 }
